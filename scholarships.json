@@ -1,0 +1,754 @@
+{
+  "lastVerified": "2026-12-28",
+  "items": [
+    {
+      "id": "stipendium-hungaricum",
+      "name": "Stipendium Hungaricum",
+      "country": "Hungary",
+      "region": "Europe",
+      "fundingStatus": "Fully Funded",
+      "fundingBadgeText": "FULLY FUNDED",
+      "fundingClass": "full",
+      "probability": "Target",
+      "probRange": "25%–45%",
+      "probScore": 35,
+      "freeApp": true,
+      "noBlockedAccount": true,
+      "deadline": "Feb 1, 2027",
+      "openDate": "2026-12-14",
+      "verified": "2026-12-28",
+      "note": "Deadline extended to Feb 1, 2027. Your Ethiopian nominating office may close earlier: ask them.",
+      "source": "https://apply.stipendiumhungaricum.hu/",
+      "closeDate": "2027-02-01",
+      "url": "https://stipendiumhungaricum.hu/",
+      "shortDesc": "Hungarian government full scholarship covering tuition, dormitory/housing allowance, medical insurance, and monthly stipend.",
+      "about": "Hungary’s flagship government scholarship program managed by Tempus Public Foundation for full-degree undergraduate studies in English at Hungarian public universities.",
+      "benefits": [
+        "100% free tuition for the full undergraduate degree.",
+        "Monthly living stipend (contribution toward living costs).",
+        "Free dormitory place or monthly housing contribution.",
+        "Comprehensive medical insurance coverage."
+      ],
+      "documents": [
+        "Online application form and motivation letter (minimum 1 page).",
+        "High school graduation certificate and official transcripts.",
+        "Current university enrollment disclosure / record (if applicable).",
+        "Passport copy or national ID with exact spelling match.",
+        "Medical certificate and English proof (or signed late-upload declaration)."
+      ],
+      "eligibility": [
+        "Citizen of an eligible Sending Partner country.",
+        "Must submit on BOTH the DreamApply portal and your national Sending Partner portal.",
+        "Pass university entrance exam / interview assessment.",
+        "Accurately disclose any active university enrollment."
+      ],
+      "steps": [
+        "Select up to 2 eligible undergraduate programs on the official study finder.",
+        "Register on apply.stipendiumhungaricum.hu and complete all profile tabs.",
+        "Upload transcripts, motivation letter, ID, and required declarations.",
+        "Submit before Feb 1, 2027 AND complete your Sending Partner submission.",
+        "Attend online university entrance exams/interviews after nomination.",
+        "Receive award decision and finalize visa legalization in Addis Ababa."
+      ]
+    },
+    {
+      "id": "turkiye-burslari",
+      "maxAge": 20,
+      "name": "Türkiye Bursları",
+      "country": "Türkiye",
+      "region": "UK/Other",
+      "fundingStatus": "Fully Funded",
+      "fundingBadgeText": "FULLY FUNDED",
+      "fundingClass": "full",
+      "probability": "Target",
+      "probRange": "35%–55%",
+      "probScore": 45,
+      "freeApp": true,
+      "noBlockedAccount": true,
+      "deadline": "Feb 20, 2027",
+      "openDate": "2027-01-10",
+      "closeDate": "2027-02-20",
+      "url": "https://turkiyeburslari.gov.tr/",
+      "shortDesc": "Full Turkish government award with tuition waiver, free dorm, flights, health insurance, monthly stipend, and 1-year Turkish prep.",
+      "about": "Türkiye Bursları is a holistic, government-funded program combining university placement with full financial support for international undergraduate students across top Turkish public universities.",
+      "benefits": [
+        "100% tuition fee waiver.",
+        "Free dormitory accommodation for undergraduate students.",
+        "Monthly living stipend + comprehensive health insurance.",
+        "Round-trip flight ticket (arrival and graduation).",
+        "1-year free TÖMER Turkish language course."
+      ],
+      "documents": [
+        "Valid passport or national ID card and recent photo.",
+        "High school diploma and full academic transcripts.",
+        "National exam results (if available).",
+        "Disclosed current university enrollment details (if applicable).",
+        "Letter of Intent, recommendation letters, and project/activity certificates."
+      ],
+      "eligibility": [
+        "Under 21 years of age for undergraduate applicants.",
+        "Meets minimum undergraduate academic eligibility criteria.",
+        "Not a Turkish citizen or currently enrolled in a Turkish university at the same level.",
+        "No IELTS/TOEFL required for Turkish-medium programs."
+      ],
+      "steps": [
+        "Create an account on TBBS when the window opens on Jan 10, 2027.",
+        "Fill out Personal, Education, Projects, and Extracurricular sections.",
+        "Choose up to 12 realistic university and program preferences.",
+        "Write a strong Letter of Intent aligned with your target major.",
+        "Submit before Feb 20, 2027 (zero application fee).",
+        "Prepare for online/in-person interview if shortlisted."
+      ]
+    },
+    {
+      "id": "tampere-finland",
+      "name": "Tampere University (Tuition Waiver)",
+      "country": "Finland",
+      "region": "Europe",
+      "fundingStatus": "Partially Funded",
+      "fundingBadgeText": "PARTIALLY FUNDED",
+      "fundingClass": "partial",
+      "probability": "Target",
+      "probRange": "25%–40%",
+      "probScore": 32,
+      "freeApp": false,
+      "noBlockedAccount": false,
+      "deadline": "Jan 21, 2027",
+      "openDate": "2027-01-07",
+      "closeDate": "2027-01-21",
+      "url": "https://www.tuni.fi/en",
+      "shortDesc": "English-taught bachelor’s degrees in Finland with 50%–100% tuition fee waivers and early-bird discounts.",
+      "about": "Tampere University offers interdisciplinary English-taught bachelor’s programs with generous institutional tuition scholarships for non-EU/EEA students.",
+      "benefits": [
+        "50% to 100% annual tuition fee waiver scholarships.",
+        "Early-bird discount available for quick acceptance.",
+        "Access to Finland’s 2-year post-study job-seeker permit."
+      ],
+      "documents": [
+        "High school completion certificate and transcripts.",
+        "Passport copy / ID.",
+        "Proof of English proficiency (check accepted tests/waivers).",
+        "Current university enrollment disclosure (if transferring/restarting)."
+      ],
+      "eligibility": [
+        "Completed upper secondary education granting university eligibility.",
+        "Meet program-specific English language requirements.",
+        "Liable to pay tuition fees as a non-EU/EEA citizen."
+      ],
+      "steps": [
+        "Select your English-taught bachelor’s program on Studyinfo.fi.",
+        "Submit the joint application between Jan 7 and Jan 21, 2027.",
+        "Check the scholarship box directly inside the application form.",
+        "Upload certified copies of all required documents.",
+        "Await admission and tuition waiver award notification."
+      ]
+    },
+    {
+      "id": "aalto-finland",
+      "name": "Aalto University (Excellence Scholarship)",
+      "country": "Finland",
+      "region": "Europe",
+      "fundingStatus": "Partially Funded",
+      "fundingBadgeText": "PARTIALLY FUNDED",
+      "fundingClass": "partial",
+      "probability": "Reach",
+      "probRange": "15%–25%",
+      "probScore": 20,
+      "freeApp": false,
+      "noBlockedAccount": false,
+      "deadline": "Jan 22, 2027",
+      "openDate": "2027-01-07",
+      "closeDate": "2027-01-22",
+      "url": "https://www.aalto.fi/en",
+      "shortDesc": "Prestigious Finnish university offering 50% and 100% tuition fee waivers for top international bachelor’s applicants.",
+      "about": "Aalto University combines business, design, and technology in English-taught bachelor’s degrees with competitive merit-based tuition scholarships.",
+      "benefits": [
+        "50% or 100% tuition fee waiver for the duration of the bachelor’s degree.",
+        "Strong career ecosystem and startup community in Helsinki region.",
+        "2-year post-study residence permit pathway."
+      ],
+      "documents": [
+        "High school diploma and official transcripts.",
+        "SAT or accepted entrance exam score (if required by program).",
+        "English proficiency documentation.",
+        "Passport copy and AAU enrollment disclosure if applicable."
+      ],
+      "eligibility": [
+        "Non-EU/EEA applicant eligible for higher education.",
+        "Competitive selection through entrance exams or SAT scores.",
+        "Strict adherence to Studyinfo.fi upload deadlines."
+      ],
+      "steps": [
+        "Review specific Bachelor’s program admission tracks on aalto.fi.",
+        "Complete the Studyinfo.fi application before Jan 22, 2027.",
+        "Opt into the Aalto Scholarship consideration inside the form.",
+        "Submit official test scores and certified educational records.",
+        "Confirm study place promptly if offered."
+      ]
+    },
+    {
+      "id": "american-university-egl",
+      "name": "American University (Emerging Global Leader)",
+      "country": "USA",
+      "region": "USA",
+      "fundingStatus": "Fully Funded",
+      "fundingBadgeText": "FULLY FUNDED",
+      "fundingClass": "full",
+      "probability": "Reach",
+      "probRange": "10%–20%",
+      "probScore": 15,
+      "freeApp": true,
+      "noBlockedAccount": true,
+      "deadline": "Jan 15, 2027",
+      "openDate": "2026-10-01",
+      "closeDate": "2027-01-15",
+      "url": "https://www.american.edu/admissions/international/au-egls.cfm",
+      "shortDesc": "Full-ride leadership scholarship in Washington, D.C. covering all billable AU expenses (tuition, room, and board).",
+      "about": "The AU Emerging Global Leader Scholarship promotes educational access and opportunity while enhancing international diversity for students dedicated to positive civic and social change.",
+      "benefits": [
+        "Covers all billable AU expenses: full tuition, room, and board.",
+        "Renewable for up to 4 years of undergraduate study.",
+        "Leadership mentorship network in Washington, D.C."
+      ],
+      "documents": [
+        "Common App or AU Application + EGLS Scholarship application.",
+        "Two essays + letter of recommendation.",
+        "Official secondary transcripts & university enrollment disclosure.",
+        "English proficiency score (IELTS/TOEFL/Duolingo) & bank letter for non-billable costs."
+      ],
+      "eligibility": [
+        "International student requiring an F-1/J-1 visa.",
+        "Strong leadership, volunteerism, and community service track record.",
+        "Must overcome obstacles and demonstrate commitment to returning home/serving communities."
+      ],
+      "steps": [
+        "Submit the Common App/AU application for Fall 2027 admission.",
+        "Complete the AU EGLS scholarship supplement before Jan 15, 2027.",
+        "Upload financial certification for non-billable expenses (books, flights, insurance).",
+        "Send official English proficiency scores before the deadline.",
+        "Monitor your AU portal for finalist interview invitations."
+      ]
+    },
+    {
+      "id": "york-canada",
+      "name": "York University (President’s International)",
+      "country": "Canada",
+      "region": "Canada",
+      "fundingStatus": "Partially Funded",
+      "fundingBadgeText": "PARTIALLY FUNDED",
+      "fundingClass": "partial",
+      "probability": "Reach",
+      "probRange": "15%–25%",
+      "probScore": 20,
+      "freeApp": false,
+      "noBlockedAccount": false,
+      "deadline": "Jan 27, 2027",
+      "openDate": "2026-10-15",
+      "closeDate": "2027-01-27",
+      "url": "https://futurestudents.yorku.ca/",
+      "shortDesc": "Major renewable international scholarship in Toronto for outstanding leaders entering undergraduate study.",
+      "about": "York University’s flagship international award recognizes students with strong leadership, community involvement, and academic promise.",
+      "benefits": [
+        "Up to $45,000 CAD/year renewable for up to 4 years.",
+        "Covers most or all international undergraduate tuition.",
+        "Eligible for Canada’s Post-Graduation Work Permit (PGWP)."
+      ],
+      "documents": [
+        "York University admission application & Student Financial Profile.",
+        "High school transcripts & current university disclosure.",
+        "2 letters of recommendation highlighting leadership.",
+        "Personal statement and proof of English proficiency."
+      ],
+      "eligibility": [
+        "International student requiring a Canadian study permit.",
+        "Strong leadership and extracurricular record.",
+        "Entering first year of a full-time undergraduate program."
+      ],
+      "steps": [
+        "Apply for undergraduate admission to York University first.",
+        "Access MyFile and obtain your York Reference Number.",
+        "Complete the International Scholarship application by Jan 27, 2027.",
+        "Upload recommendation letters and financial profile.",
+        "Monitor MyFile for award decisions in spring."
+      ]
+    },
+    {
+      "id": "carleton-canada",
+      "name": "Carleton University (Prestige / Entrance)",
+      "country": "Canada",
+      "region": "Canada",
+      "fundingStatus": "Partially Funded",
+      "fundingBadgeText": "PARTIALLY FUNDED",
+      "fundingClass": "partial",
+      "probability": "Target",
+      "probRange": "30%–45%",
+      "probScore": 37,
+      "freeApp": false,
+      "noBlockedAccount": false,
+      "deadline": "Mar 1, 2027",
+      "openDate": "2026-10-01",
+      "closeDate": "2027-03-01",
+      "url": "https://carleton.ca/",
+      "shortDesc": "Top renewable entrance awards in Ottawa for international students with strong community engagement.",
+      "about": "Carleton University offers Prestige and automatic entrance scholarships to support international undergraduates in Business, Economics, and Public Affairs.",
+      "benefits": [
+        "Prestige awards ranging from $20,000 CAD to full tuition.",
+        "Automatic renewable entrance scholarships available.",
+        "Access to co-op work terms and PGWP eligibility."
+      ],
+      "documents": [
+        "Completed Carleton undergraduate application.",
+        "Prestige Scholarship application form & extracurricular summary.",
+        "Official transcripts & current university disclosure.",
+        "Reference letter and English proficiency proof."
+      ],
+      "eligibility": [
+        "Entering directly from secondary school (verify rules if currently enrolled at university).",
+        "Demonstrated leadership and community impact.",
+        "Meet program-specific prerequisite requirements."
+      ],
+      "steps": [
+        "Submit your Carleton University admission application.",
+        "Download and complete the Prestige Scholarship application.",
+        "Attach your reference letter and activity summary.",
+        "Submit by March 1, 2027.",
+        "Check Carleton360 portal for updates."
+      ]
+    },
+    {
+      "id": "bologna-dsu",
+      "name": "University of Bologna (DSU / ER.GO Aid)",
+      "country": "Italy",
+      "region": "Europe",
+      "fundingStatus": "Tuition-Free",
+      "fundingBadgeText": "TUITION-FREE / NEED-BASED",
+      "fundingClass": "free",
+      "probability": "Safety–Target",
+      "probRange": "45%–65%",
+      "probScore": 55,
+      "freeApp": false,
+      "noBlockedAccount": true,
+      "deadline": "Rolling / Spring 2027",
+      "openDate": "2027-01-15",
+      "closeDate": "2027-05-31",
+      "url": "https://www.unibo.it/en",
+      "shortDesc": "Historic Italian public university offering regional need-based DSU/ER.GO grants, meal cards, and tuition waivers.",
+      "about": "The University of Bologna welcomes international undergraduates to English-taught Business and Economics tracks backed by Italy’s generous regional need-based aid system.",
+      "benefits": [
+        "Full tuition fee waiver through ER.GO / DSU need-based aid.",
+        "Annual living stipend + subsidized or free university canteen meals.",
+        "Low cost of living compared to Western Europe / North America."
+      ],
+      "documents": [
+        "High school diploma and transcripts (legalized/translated).",
+        "Current university enrollment disclosure if applicable.",
+        "Family income and property certificates (translated & legalized for ISEE Parificato).",
+        "Passport copy and English proof / entrance test result."
+      ],
+      "eligibility": [
+        "Completed 12 years of schooling (verify if AAU year 1 is needed for foundation parity).",
+        "Meet financial need thresholds for ER.GO regional scholarship.",
+        "Pass required English or program admission assessment."
+      ],
+      "steps": [
+        "Apply for an English-taught bachelor’s program on Studenti Online.",
+        "Register on the Universitaly portal for pre-enrollment.",
+        "Legalize family income & academic documents in Addis Ababa.",
+        "Submit the ER.GO regional scholarship application in summer.",
+        "Apply for the Italian national student visa (Type D)."
+      ]
+    },
+    {
+      "id": "sapienza-rome",
+      "name": "Sapienza University of Rome (LazioDisco)",
+      "country": "Italy",
+      "region": "Europe",
+      "fundingStatus": "Tuition-Free",
+      "fundingBadgeText": "TUITION-FREE / NEED-BASED",
+      "fundingClass": "free",
+      "probability": "Safety–Target",
+      "probRange": "45%–65%",
+      "probScore": 55,
+      "freeApp": false,
+      "noBlockedAccount": true,
+      "deadline": "Spring 2027",
+      "openDate": "2027-01-10",
+      "closeDate": "2027-05-15",
+      "url": "https://www.uniroma1.it/en",
+      "shortDesc": "One of Europe’s largest public universities with very low income-based tuition and regional LazioDisco scholarships.",
+      "about": "Sapienza offers affordable English-taught undergraduate degrees in Rome supported by the LazioDisco regional need-based scholarship program.",
+      "benefits": [
+        "Tuition waived or reduced to minimal administrative fees.",
+        "LazioDisco annual cash stipend + housing/meal access.",
+        "Right to work part-time while studying in Italy."
+      ],
+      "documents": [
+        "High school certificate & transcripts.",
+        "Current university enrollment disclosure.",
+        "Passport copy & English proficiency documentation.",
+        "Legalized family economic documents for LazioDisco."
+      ],
+      "eligibility": [
+        "Completion of recognized secondary education (12 years).",
+        "Satisfy program pre-selection requirements.",
+        "Financial need eligibility for regional grants."
+      ],
+      "steps": [
+        "Submit pre-selection application on the Sapienza MoveIN portal.",
+        "Receive pre-acceptance letter and complete Universitaly pre-enrollment.",
+        "Prepare legalized income documents for LazioDisco.",
+        "Submit scholarship application before the summer deadline.",
+        "Book student visa appointment at the Italian Embassy."
+      ]
+    },
+    {
+      "id": "turin-italy",
+      "name": "University of Turin (EDISU Regional Aid)",
+      "country": "Italy",
+      "region": "Europe",
+      "fundingStatus": "Tuition-Free",
+      "fundingBadgeText": "TUITION-FREE / NEED-BASED",
+      "fundingClass": "free",
+      "probability": "Safety–Target",
+      "probRange": "45%–65%",
+      "probScore": 55,
+      "freeApp": false,
+      "noBlockedAccount": true,
+      "deadline": "Spring 2027",
+      "openDate": "2027-01-05",
+      "closeDate": "2027-04-30",
+      "url": "https://en.unito.it/",
+      "shortDesc": "Accessible Italian public university with strong Business/Economics degrees and EDISU Piemonte need-based scholarships.",
+      "about": "The University of Turin combines affordable living in northern Italy with accessible English-taught degrees and comprehensive regional need-based funding.",
+      "benefits": [
+        "Full tuition waiver for eligible need-based students.",
+        "EDISU Piemonte stipend, residence spot, and subsidized meals.",
+        "Part-time work rights during undergraduate studies."
+      ],
+      "documents": [
+        "Academic transcripts & secondary school diploma.",
+        "Passport copy & English proof.",
+        "Current university enrollment disclosure if applicable.",
+        "Legalized family income documentation for EDISU."
+      ],
+      "eligibility": [
+        "Meet Italian 12-year schooling equivalence.",
+        "Pass program admission evaluation.",
+        "Meet EDISU economic criteria."
+      ],
+      "steps": [
+        "Create an account on Apply@UniTo and upload academic records.",
+        "Complete Universitaly pre-enrollment after acceptance.",
+        "Authenticate academic & income documents at MoFA and Embassy.",
+        "Apply for EDISU Piemonte scholarship online.",
+        "Apply for the Type D student visa."
+      ]
+    },
+    {
+      "id": "russian-quota",
+      "name": "Russian Government Quota Scholarship",
+      "country": "Russia",
+      "region": "UK/Other",
+      "fundingStatus": "Fully Funded",
+      "fundingBadgeText": "FULLY FUNDED",
+      "fundingClass": "full",
+      "probability": "Target",
+      "probRange": "40%–60%",
+      "probScore": 50,
+      "freeApp": true,
+      "noBlockedAccount": true,
+      "deadline": "Jan 15, 2027",
+      "openDate": "2026-10-01",
+      "closeDate": "2027-01-15",
+      "note": "Jan 15 comes from third-party listings, and the application portal may have moved to the ruID app. Confirm with the Russian House in Addis Ababa.",
+      "url": "https://education-in-russia.com/",
+      "shortDesc": "Government-funded undergraduate seats covering full tuition, subsidized dorms, and a 1-year Russian prep faculty.",
+      "about": "The Education in Russia portal allocates tuition-free government quota seats across hundreds of Russian universities with optional Russian language preparation.",
+      "benefits": [
+        "100% tuition fee coverage for the entire degree.",
+        "Heavily subsidized student dormitory accommodation.",
+        "Basic monthly government stipend + 1-year language prep faculty."
+      ],
+      "documents": [
+        "Completed Education in Russia online profile.",
+        "High school certificate and transcripts (notarized/translated).",
+        "Passport copy with sufficient validity.",
+        "Medical clearance certificates."
+      ],
+      "eligibility": [
+        "Completed secondary education.",
+        "Pass local embassy/Russian House document screening & selection.",
+        "No mandatory IELTS/TOEFL for Russian-medium prep track."
+      ],
+      "steps": [
+        "Register on education-in-russia.com and pick up to 6 universities.",
+        "Upload scanned passport, photo, and academic transcripts.",
+        "Submit before the local country quota deadline.",
+        "Complete screening interview with the local selection office.",
+        "Receive university placement and student visa invitation."
+      ]
+    },
+    {
+      "id": "csc-china",
+      "name": "Chinese Government Scholarship (CSC)",
+      "maxAge": 24,
+      "country": "China",
+      "region": "Asia",
+      "fundingStatus": "Fully Funded",
+      "fundingBadgeText": "FULLY FUNDED",
+      "fundingClass": "full",
+      "probability": "Target",
+      "probRange": "35%–55%",
+      "probScore": 45,
+      "freeApp": true,
+      "noBlockedAccount": true,
+      "deadline": "Mar 31, 2027",
+      "openDate": "2026-11-01",
+      "closeDate": "2027-03-31",
+      "url": "https://www.campuschina.org/",
+      "shortDesc": "Full Chinese government undergraduate award covering tuition, free dorm, medical insurance, and monthly living allowance.",
+      "about": "The CSC scholarship supports international students at top Chinese universities in English- or Chinese-taught degrees across Logistics, Business, and IT.",
+      "benefits": [
+        "Full tuition waiver.",
+        "Free on-campus dormitory accommodation.",
+        "Monthly living stipend (approx. 2,500 RMB for undergrads).",
+        "Comprehensive medical insurance."
+      ],
+      "documents": [
+        "CSC online application form & university portal form.",
+        "High school diploma and transcripts.",
+        "Study plan (minimum 200 words).",
+        "Foreigner Physical Examination Form & non-criminal record.",
+        "Two recommendation letters & English proof (or MOI where accepted)."
+      ],
+      "eligibility": [
+        "Non-Chinese citizen in good health.",
+        "Under 25 years of age for undergraduate applicants.",
+        "Completed high school diploma with good standing."
+      ],
+      "steps": [
+        "Select Type A (Embassy) or Type B (University) agency number.",
+        "Apply on campuschina.org and the target university portal.",
+        "Upload physical exam, non-criminal record, and study plan.",
+        "Submit before the March 31, 2027 deadline.",
+        "Wait for JW201 visa form and admission notice."
+      ]
+    },
+    {
+      "id": "asu-usa",
+      "name": "Arizona State University (New American)",
+      "country": "USA",
+      "region": "USA",
+      "fundingStatus": "Partially Funded",
+      "fundingBadgeText": "PARTIALLY FUNDED",
+      "fundingClass": "partial",
+      "probability": "Safety",
+      "probRange": "60%–75%",
+      "probScore": 67,
+      "freeApp": false,
+      "noBlockedAccount": false,
+      "deadline": "Rolling 2027",
+      "openDate": "2026-09-01",
+      "closeDate": "2027-05-01",
+      "url": "https://admission.asu.edu/",
+      "shortDesc": "High-acceptance US public research university offering automatic New American University merit scholarships.",
+      "about": "Arizona State University is widely known for holistic, accessible international admissions and automatic partial merit scholarships for qualified undergraduates.",
+      "benefits": [
+        "Automatic merit scholarships (typically $5,000–$15,500/year).",
+        "Strong Supply Chain Management & Business programs.",
+        "OPT work authorization after graduation."
+      ],
+      "documents": [
+        "Online admission application & fee (or waiver if eligible).",
+        "Official high school transcripts.",
+        "Disclosed current university enrollment record.",
+        "English proficiency score (IELTS/TOEFL/Duolingo).",
+        "Financial guarantee for I-20 issuance."
+      ],
+      "eligibility": [
+        "Completion of secondary education.",
+        "Meet ASU core competency requirements.",
+        "English proficiency requirement must be satisfied before enrollment."
+      ],
+      "steps": [
+        "Submit the ASU undergraduate application online.",
+        "Upload official transcripts and English test score.",
+        "Get automatically evaluated for New American University merit aid.",
+        "Submit financial guarantee to receive Form I-20.",
+        "Schedule F-1 student visa interview."
+      ]
+    },
+    {
+      "id": "usf-usa",
+      "name": "University of South Florida (Intl Merit)",
+      "country": "USA",
+      "region": "USA",
+      "fundingStatus": "Partially Funded",
+      "fundingBadgeText": "PARTIALLY FUNDED",
+      "fundingClass": "partial",
+      "probability": "Safety",
+      "probRange": "60%–75%",
+      "probScore": 67,
+      "freeApp": false,
+      "noBlockedAccount": false,
+      "deadline": "Rolling 2027",
+      "openDate": "2026-09-01",
+      "closeDate": "2027-05-01",
+      "url": "https://www.usf.edu/admissions/",
+      "shortDesc": "Affordable Florida public university with automatic international merit awards up to $12,000/year.",
+      "about": "USF offers high-value public education with strong business, logistics, and economics majors plus clear international merit award tiers.",
+      "benefits": [
+        "Automatic merit scholarships for international freshmen.",
+        "Competitive public out-of-state tuition.",
+        "Optional Practical Training (OPT) eligibility."
+      ],
+      "documents": [
+        "Online application (Common App or USF portal).",
+        "Official high school transcripts & current university disclosure.",
+        "English proficiency test score.",
+        "Bank statement / sponsor letter for I-20."
+      ],
+      "eligibility": [
+        "High school graduate meeting USF admissions criteria.",
+        "Satisfy English proficiency requirement.",
+        "Submit all documents before priority scholarship deadline."
+      ],
+      "steps": [
+        "Apply via Common App or the USF Admissions portal.",
+        "Send transcripts and English test score.",
+        "Review automatic international scholarship offer.",
+        "Submit financial documents for Form I-20.",
+        "Prepare for F-1 visa interview."
+      ]
+    },
+    {
+      "id": "memphis-usa",
+      "name": "University of Memphis (Holistic Intl)",
+      "country": "USA",
+      "region": "USA",
+      "fundingStatus": "Partially Funded",
+      "fundingBadgeText": "PARTIALLY FUNDED",
+      "fundingClass": "partial",
+      "probability": "Safety",
+      "probRange": "65%–80%",
+      "probScore": 72,
+      "freeApp": false,
+      "noBlockedAccount": false,
+      "deadline": "Rolling 2027",
+      "openDate": "2026-09-01",
+      "closeDate": "2027-05-15",
+      "url": "https://www.memphis.edu/admissions/",
+      "shortDesc": "Accessible US university located in a major global logistics hub (FedEx HQ) with international tuition scholarships.",
+      "about": "The University of Memphis provides practical supply chain & logistics exposure alongside approachable admission requirements and partial international awards.",
+      "benefits": [
+        "International Merit Scholarships reducing out-of-state tuition.",
+        "Prime location for logistics and supply chain internships.",
+        "Low city cost of living compared to coastal US hubs."
+      ],
+      "documents": [
+        "Online international undergraduate application.",
+        "High school transcripts (evaluated if required).",
+        "Current university enrollment disclosure.",
+        "English test score (Duolingo/IELTS/TOEFL)."
+      ],
+      "eligibility": [
+        "Secondary school completion.",
+        "Meet English proficiency requirement.",
+        "Demonstrate funding capacity for remaining tuition & living costs."
+      ],
+      "steps": [
+        "Apply online through the University of Memphis portal.",
+        "Upload academic transcripts and English score.",
+        "Submit the separate International Scholarship application.",
+        "Complete financial verification to receive I-20.",
+        "Apply for US F-1 visa."
+      ]
+    },
+    {
+      "id": "troy-usa",
+      "name": "Troy University (Chancellor’s / Intl)",
+      "country": "USA",
+      "region": "USA",
+      "fundingStatus": "Partially Funded",
+      "fundingBadgeText": "PARTIALLY FUNDED",
+      "fundingClass": "partial",
+      "probability": "Safety",
+      "probRange": "65%–80%",
+      "probScore": 72,
+      "freeApp": false,
+      "noBlockedAccount": false,
+      "deadline": "Rolling 2027",
+      "openDate": "2026-09-01",
+      "closeDate": "2027-06-01",
+      "url": "https://www.troy.edu/admissions/",
+      "shortDesc": "Very accessible Alabama public university known for affordable tuition and automatic international tuition waivers.",
+      "about": "Troy University attracts a large international student community with straightforward admissions, rolling deadlines, and partial tuition scholarships.",
+      "benefits": [
+        "Chancellor’s and International scholarships lowering tuition to near in-state rates.",
+        "Affordable campus living in Alabama.",
+        "Rolling admissions with fast decision turnaround."
+      ],
+      "documents": [
+        "Troy online application.",
+        "Official high school transcripts.",
+        "Current university enrollment disclosure.",
+        "English test score & financial guarantee."
+      ],
+      "eligibility": [
+        "Completed high school education.",
+        "Meet minimum international admission criteria.",
+        "Satisfy English language requirement."
+      ],
+      "steps": [
+        "Submit the online international application.",
+        "Upload transcripts and English proficiency score.",
+        "Apply for the International Scholarship if eligible.",
+        "Receive Form I-20 upon submitting financial proof.",
+        "Book your F-1 visa interview."
+      ]
+    },
+    {
+      "id": "manitoba-canada",
+      "name": "U of Manitoba / Red River College (PGWP)",
+      "country": "Canada",
+      "region": "Canada",
+      "fundingStatus": "Partially Funded",
+      "fundingBadgeText": "PARTIALLY FUNDED",
+      "fundingClass": "partial",
+      "probability": "Safety",
+      "probRange": "60%–75%",
+      "probScore": 67,
+      "freeApp": false,
+      "noBlockedAccount": false,
+      "deadline": "Rolling 2027",
+      "openDate": "2026-10-01",
+      "closeDate": "2027-04-30",
+      "url": "https://umanitoba.ca/",
+      "shortDesc": "Accessible Manitoba university & college-to-degree pathway with lower living costs and PGWP eligibility.",
+      "about": "Both the University of Manitoba and Red River College Polytech offer practical, lower-cost Canadian study pathways in Business, Logistics, and Supply Chain with strong Post-Graduation Work Permit (PGWP) eligibility.",
+      "benefits": [
+        "Lower tuition and living costs compared to Toronto or Vancouver.",
+        "Entrance scholarships for international students.",
+        "Eligible for Canada’s Post-Graduation Work Permit (PGWP)."
+      ],
+      "documents": [
+        "Online admission application.",
+        "High school transcripts & completion certificate.",
+        "Current university enrollment disclosure.",
+        "English proficiency test score (IELTS/Duolingo/TOEFL)."
+      ],
+      "eligibility": [
+        "Completed secondary education with qualifying subject scores.",
+        "Meet English language proficiency requirements.",
+        "Show proof of funds for tuition and living costs for study permit."
+      ],
+      "steps": [
+        "Apply online to University of Manitoba or Red River College Polytech.",
+        "Upload transcripts and English proficiency score.",
+        "Accept your offer and pay any required tuition deposit.",
+        "Apply for the Canadian study permit with your Letter of Acceptance.",
+        "Prepare arrival and housing in Winnipeg."
+      ]
+    }
+  ]
+}
